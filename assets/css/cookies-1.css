@@ -1,0 +1,27 @@
+/* HubSpot cookie notice, restyled as a small BDA box (bottom left on desktop, bottom edge on phones) */
+html #hs-banner-parent #hs-eu-cookie-confirmation{
+  inset:auto auto 24px 24px !important; width:340px !important; max-width:calc(100% - 32px) !important; max-height:none !important;
+  background:#0A0A0A !important; color:#E8E8E8 !important; border:1px solid #262626 !important; border-radius:0 !important;
+  box-shadow:0 12px 32px rgba(0,0,0,.32) !important; font-family:"Inter", system-ui, -apple-system, "Segoe UI", sans-serif !important; font-size:12.5px !important; overflow:visible !important
+}
+html #hs-banner-parent #hs-eu-cookie-confirmation #hs-eu-cookie-confirmation-inner{padding:18px 20px 16px !important; gap:12px !important; border-top:2px solid #93D6ED !important}
+html #hs-banner-parent #hs-eu-cookie-confirmation #hs-eu-policy-wording,
+html #hs-banner-parent #hs-eu-cookie-confirmation #hs-eu-policy-wording *{font-size:12.5px !important; line-height:1.55 !important; color:#E8E8E8 !important; margin:0 !important; max-height:none !important}
+html #hs-banner-parent #hs-eu-cookie-confirmation #hs-eu-policy-wording a{color:#93D6ED !important; text-decoration:underline !important; text-underline-offset:2px}
+html #hs-banner-parent #hs-eu-cookie-confirmation #hs-eu-cookie-disclaimer{display:none !important}
+html #hs-banner-parent #hs-eu-cookie-confirmation #hs-eu-cookie-confirmation-buttons-area,
+html #hs-banner-parent #hs-eu-cookie-confirmation #hs-eu-confirmation-button-group,
+html #hs-banner-parent #hs-eu-cookie-confirmation #hs-eu-opt-in-buttons{display:flex !important; flex-direction:row !important; justify-content:flex-start !important; align-items:center !important; gap:8px !important; width:auto !important; margin:0 !important}
+html #hs-banner-parent #hs-eu-cookie-confirmation #hs-eu-confirmation-button,
+html #hs-banner-parent #hs-eu-cookie-confirmation #hs-eu-decline-button{
+  font-family:"IBM Plex Mono", ui-monospace, Menlo, monospace !important; font-size:10.5px !important; letter-spacing:.14em !important; text-transform:uppercase !important;
+  line-height:1 !important; padding:10px 14px !important; border-radius:0 !important; margin:0 !important; width:auto !important; min-width:0 !important; cursor:pointer !important; box-shadow:none !important
+}
+html #hs-banner-parent #hs-eu-cookie-confirmation #hs-eu-confirmation-button{background:#93D6ED !important; color:#0A0A0A !important; border:1px solid #93D6ED !important}
+html #hs-banner-parent #hs-eu-cookie-confirmation #hs-eu-decline-button{background:transparent !important; color:#E8E8E8 !important; border:1px solid #3A3A3A !important}
+html #hs-banner-parent #hs-eu-cookie-confirmation #hs-eu-confirmation-button:hover{background:#D6EEF6 !important; border-color:#D6EEF6 !important}
+html #hs-banner-parent #hs-eu-cookie-confirmation #hs-eu-decline-button:hover{border-color:#E8E8E8 !important}
+html #hs-banner-parent #hs-eu-cookie-confirmation button:focus-visible{outline:2px solid #93D6ED !important; outline-offset:2px !important}
+@media (max-width:600px){
+  html #hs-banner-parent #hs-eu-cookie-confirmation{inset:auto 16px 16px 16px !important; width:auto !important; max-width:none !important}
+}
